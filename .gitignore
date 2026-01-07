@@ -1,0 +1,7 @@
+env/
+.env
+node_modules/
+.vscode/
+*.mdf
+*.ldf
+__pycache__/
