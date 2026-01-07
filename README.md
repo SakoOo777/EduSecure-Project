@@ -23,6 +23,7 @@ A robust Full-Stack educational platform designed with a "Security-First" approa
 
 ## 🛠️ Setup & Installation
 
+> **Note:** The live preview (Netlify link) showcases the Frontend UI only. To experience the full functionality including database operations, security hashing, and API responses, please follow the **Local Setup** instructions below.
 1. **Database:** Execute the `database_setup.sql` script in SQL Server to create the schema and demo data.
 2. **Backend:** - Navigate to `/edusecure-api`.
    - Install dependencies: `pip install -r requirements.txt`.
